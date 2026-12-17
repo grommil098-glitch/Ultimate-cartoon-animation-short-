@@ -1,0 +1,243 @@
+{
+ "title": "The Bell in the Belly",
+ "mood": "upbeat",
+ "cast": {
+  "tara": {
+   "skin": "tan",
+   "outfit": "tshirt",
+   "color": "#7A4A1A",
+   "hair": "short",
+   "hair_col": "#1C1B22"
+  }
+ },
+ "shots": [
+  {
+   "kind": "wide",
+   "s": [
+    0
+   ],
+   "set": "hospital",
+   "time": "day",
+   "chars": [
+    {
+     "id": "tara",
+     "x": 960,
+     "emotion": "neutral",
+     "pose": "idle",
+     "beats": [
+      {
+       "at": "second",
+       "pose": "present",
+       "emotion": "excited"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "drift": 6
+   },
+   "visual_intent": "Wide hospital view: the small bell tolls in the body's belly; no cafe, no school; tara is in frame (neutral), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    1
+   ],
+   "set": "hospital",
+   "time": "day",
+   "who": "tara",
+   "side": "right",
+   "emotion": "happy",
+   "pose": "point",
+   "beats": [
+    {
+     "at": "contraction",
+     "pose": "celebrate",
+     "emotion": "neutral"
+    }
+   ],
+   "visual_intent": "Closeup of the heart — a brief contraction, then rest; no cafe; tara is in frame (happy), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    2
+   ],
+   "set": "hospital",
+   "time": "day",
+   "chars": [
+    {
+     "id": "tara",
+     "x": 960,
+     "emotion": "worried",
+     "pose": "hold",
+     "beats": [
+      {
+       "at": "listened",
+       "pose": "think",
+       "emotion": "happy"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "drift": 6
+   },
+   "visual_intent": "Closeup of tara in the hospital ward listening — only the beat; no cafe, no school; tara is in frame (worried), the camera stays on the same place."
+  },
+  {
+   "kind": "walk",
+   "s": [
+    3
+   ],
+   "set": "hospital",
+   "time": "day",
+   "chars": [
+    {
+     "id": "tara",
+     "x": 820,
+     "emotion": "calm",
+     "pose": "idle",
+     "walk": [
+      700,
+      1220
+     ]
+    }
+   ],
+   "visual_intent": "Closeup of tara's hand — the rhythm is hers; no school; tara is in frame (calm), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    4
+   ],
+   "set": "hospital",
+   "time": "day",
+   "who": "tara",
+   "side": "left",
+   "emotion": "shocked",
+   "pose": "present",
+   "beats": [
+    {
+     "at": "heart",
+     "pose": "idle",
+     "emotion": "calm"
+    }
+   ],
+   "visual_intent": "Wide hospital view: the heart as a clock — the clock wears the body; no cafe; tara is in frame (shocked), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    5
+   ],
+   "set": "hospital",
+   "time": "day",
+   "chars": [
+    {
+     "id": "tara",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "celebrate",
+     "beats": [
+      {
+       "at": "followed",
+       "pose": "point",
+       "emotion": "shocked"
+      }
+     ]
+    }
+   ],
+   "visual_intent": "Wide hospital view: tara follows the pulse — neck, chest, belly; no cafe; tara is in frame (thinking), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    6
+   ],
+   "set": "hospital",
+   "time": "day",
+   "who": "tara",
+   "side": "left",
+   "emotion": "confident",
+   "pose": "think",
+   "beats": [
+    {
+     "at": "interval",
+     "pose": "hold",
+     "emotion": "thinking"
+    }
+   ],
+   "visual_intent": "Closeup of the silence between the hospital beats — the interval; no cafe, no school; tara is in frame (confident), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    7
+   ],
+   "set": "hospital",
+   "time": "day",
+   "chars": [
+    {
+     "id": "tara",
+     "x": 960,
+     "emotion": "excited",
+     "pose": "shrug",
+     "beats": [
+      {
+       "at": "question",
+       "pose": "explain",
+       "emotion": "confident"
+      }
+     ]
+    }
+   ],
+   "visual_intent": "Wide hospital view: tara asks — where does the sound come from; no cafe; tara is in frame (excited), the camera stays on the same place."
+  },
+  {
+   "kind": "walk",
+   "s": [
+    8
+   ],
+   "set": "hospital",
+   "time": "day",
+   "chars": [
+    {
+     "id": "tara",
+     "x": 820,
+     "emotion": "neutral",
+     "pose": "idle",
+     "walk": [
+      700,
+      1220
+     ]
+    }
+   ],
+   "visual_intent": "Closeup of the bell — the body's own bell; no school; tara is in frame (neutral), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    9
+   ],
+   "set": "hospital",
+   "time": "day",
+   "who": "tara",
+   "side": "right",
+   "emotion": "happy",
+   "pose": "point",
+   "beats": [
+    {
+     "at": "sound",
+     "pose": "celebrate",
+     "emotion": "neutral"
+    }
+   ],
+   "visual_intent": "Polaroid of tara — the bell kept its sound, the body its beat; no school; tara is in frame (happy), the camera stays on the same place.",
+   "polaroid": {
+    "at": "beat",
+    "who": "tara"
+   }
+  }
+ ]
+}

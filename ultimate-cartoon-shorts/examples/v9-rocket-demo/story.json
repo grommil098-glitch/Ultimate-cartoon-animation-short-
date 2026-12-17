@@ -1,0 +1,149 @@
+{
+ "title": "The Last Seed",
+ "mood": "dramatic",
+ "strict_object_match": true,
+ "cast": {
+  "mira": {
+   "skin": "tan",
+   "outfit": "sweater",
+   "color": "#416A8A",
+   "hair": "bun",
+   "hair_col": "#29232A"
+  }
+ },
+ "shots": [
+  {
+   "kind": "wide",
+   "set": "space_station",
+   "s": [
+    0
+   ],
+   "visual_intent": "Inside a spacecraft cabin. Mira holds a small seed capsule while a clearly recognizable rocket is visible near the central viewport. Show the Earth outside; do not show a cafe, house or office.",
+   "required_props": [
+    "rocket"
+   ],
+   "chars": [
+    {
+     "id": "mira",
+     "x": 900,
+     "pose": "hold",
+     "emotion": "happy"
+    }
+   ],
+   "props": [
+    {
+     "icon": "rocket",
+     "x": 1120,
+     "y": 560,
+     "s": 0.55,
+     "at": "rocket"
+    }
+   ],
+   "tag": "THE LAST SEED"
+  },
+  {
+   "kind": "closeup",
+   "set": "space_station",
+   "s": [
+    1
+   ],
+   "visual_intent": "Close-up of Mira inside the same space station, watching the launch countdown with a worried but determined expression. Keep the spacecraft interior visible as a blurred background.",
+   "who": "mira",
+   "emotion": "worried",
+   "pose": "think",
+   "side": "left",
+   "beats": [
+    {
+     "at": "countdown",
+     "emotion": "confident",
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "space_station",
+   "s": [
+    2
+   ],
+   "visual_intent": "Inside the same space station. Show the exact rocket launching upward past the viewport, with its exhaust flame visible. Do not replace the rocket with a plane or spaceship icon.",
+   "required_props": [
+    "rocket"
+   ],
+   "chars": [
+    {
+     "id": "mira",
+     "x": 780,
+     "pose": "point",
+     "emotion": "excited"
+    }
+   ],
+   "props": [
+    {
+     "icon": "rocket",
+     "x": 1080,
+     "y": 850,
+     "s": 0.78,
+     "at": "launched",
+     "motion": "launch",
+     "duration": 2.1,
+     "distance": 640
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "launched"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      960,
+      540
+     ],
+     [
+      970,
+      420
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "wide",
+   "set": "space_station",
+   "s": [
+    3
+   ],
+   "visual_intent": "A wide, quiet view through the central circular viewport. Show the blue Earth glowing outside the spacecraft. Do not add a cafe or city street.",
+   "chars": [
+    {
+     "id": "mira",
+     "x": 960,
+     "pose": "idle",
+     "emotion": "calm"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "set": "space_station",
+   "s": [
+    4
+   ],
+   "visual_intent": "Close-up of Mira inside the same spacecraft, looking toward the Earth viewport with a peaceful, determined expression. Keep the spacecraft interior background consistent.",
+   "who": "mira",
+   "emotion": "confident",
+   "pose": "hold",
+   "side": "right",
+   "polaroid": {
+    "at": "protecting tomorrow",
+    "who": "mira"
+   }
+  }
+ ]
+}
