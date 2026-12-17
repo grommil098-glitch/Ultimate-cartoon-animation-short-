@@ -1,0 +1,243 @@
+{
+ "title": "The Candle That Answers",
+ "mood": "upbeat",
+ "cast": {
+  "nina": {
+   "skin": "fair",
+   "outfit": "tshirt",
+   "color": "#C8242C",
+   "hair": "short",
+   "hair_col": "#2A1E16"
+  }
+ },
+ "shots": [
+  {
+   "kind": "wide",
+   "s": [
+    0
+   ],
+   "set": "table",
+   "time": "night",
+   "chars": [
+    {
+     "id": "nina",
+     "x": 960,
+     "emotion": "neutral",
+     "pose": "idle",
+     "beats": [
+      {
+       "at": "candle",
+       "pose": "present",
+       "emotion": "excited"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "drift": 6
+   },
+   "visual_intent": "Wide table view: nina lights the candle — wick, match, the shape of light; no cafe, no school; nina is in frame (neutral), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    1
+   ],
+   "set": "table",
+   "time": "night",
+   "who": "nina",
+   "side": "right",
+   "emotion": "happy",
+   "pose": "point",
+   "beats": [
+    {
+     "at": "candle",
+     "pose": "celebrate",
+     "emotion": "neutral"
+    }
+   ],
+   "visual_intent": "Wide table view: the light takes the table; no cafe; nina is in frame (happy), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    2
+   ],
+   "set": "table",
+   "time": "night",
+   "chars": [
+    {
+     "id": "nina",
+     "x": 960,
+     "emotion": "worried",
+     "pose": "hold",
+     "beats": [
+      {
+       "at": "light",
+       "pose": "think",
+       "emotion": "happy"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "drift": 6
+   },
+   "visual_intent": "Closeup of the light — the shape of the room; no school; nina is in frame (worried), the camera stays on the same place."
+  },
+  {
+   "kind": "walk",
+   "s": [
+    3
+   ],
+   "set": "table",
+   "time": "night",
+   "chars": [
+    {
+     "id": "nina",
+     "x": 820,
+     "emotion": "calm",
+     "pose": "idle",
+     "walk": [
+      700,
+      1220
+     ]
+    }
+   ],
+   "visual_intent": "Closeup of the candle wick on the table — the flame pulled alive; no cafe; nina is in frame (calm), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    4
+   ],
+   "set": "table",
+   "time": "night",
+   "who": "nina",
+   "side": "left",
+   "emotion": "shocked",
+   "pose": "present",
+   "beats": [
+    {
+     "at": "candle",
+     "pose": "idle",
+     "emotion": "calm"
+    }
+   ],
+   "visual_intent": "Wide table view: nina asks — how far does the light go; no school; nina is in frame (shocked), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    5
+   ],
+   "set": "table",
+   "time": "night",
+   "chars": [
+    {
+     "id": "nina",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "celebrate",
+     "beats": [
+      {
+       "at": "answered",
+       "pose": "point",
+       "emotion": "shocked"
+      }
+     ]
+    }
+   ],
+   "visual_intent": "Closeup of the candle — the answer, a flicker; no cafe; nina is in frame (thinking), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    6
+   ],
+   "set": "table",
+   "time": "night",
+   "who": "nina",
+   "side": "left",
+   "emotion": "confident",
+   "pose": "think",
+   "beats": [
+    {
+     "at": "watched",
+     "pose": "hold",
+     "emotion": "thinking"
+    }
+   ],
+   "visual_intent": "Wide table view: the wax — its shape kept; no school; nina is in frame (confident), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    7
+   ],
+   "set": "table",
+   "time": "night",
+   "chars": [
+    {
+     "id": "nina",
+     "x": 960,
+     "emotion": "excited",
+     "pose": "shrug",
+     "beats": [
+      {
+       "at": "and",
+       "pose": "explain",
+       "emotion": "confident"
+      }
+     ]
+    }
+   ],
+   "visual_intent": "Closeup of nina's hand — the candle holds her; no cafe; nina is in frame (excited), the camera stays on the same place."
+  },
+  {
+   "kind": "walk",
+   "s": [
+    8
+   ],
+   "set": "table",
+   "time": "night",
+   "chars": [
+    {
+     "id": "nina",
+     "x": 820,
+     "emotion": "neutral",
+     "pose": "idle",
+     "walk": [
+      700,
+      1220
+     ]
+    }
+   ],
+   "visual_intent": "Wide table view: the light enough — the room lit; no cafe; nina is in frame (neutral), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    9
+   ],
+   "set": "table",
+   "time": "night",
+   "who": "nina",
+   "side": "right",
+   "emotion": "happy",
+   "pose": "point",
+   "beats": [
+    {
+     "at": "candle",
+     "pose": "celebrate",
+     "emotion": "neutral"
+    }
+   ],
+   "visual_intent": "Polaroid of the burned-on candle — the light stayed; no cafe; nina is in frame (happy), the camera stays on the same place.",
+   "polaroid": {
+    "at": "kept",
+    "who": "nina"
+   }
+  }
+ ]
+}

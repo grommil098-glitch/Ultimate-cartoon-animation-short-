@@ -1,0 +1,243 @@
+{
+ "title": "The Salt Dish",
+ "mood": "upbeat",
+ "cast": {
+  "lenora": {
+   "skin": "tan",
+   "outfit": "tshirt",
+   "color": "#3A6F8F",
+   "hair": "short",
+   "hair_col": "#1C1B22"
+  }
+ },
+ "shots": [
+  {
+   "kind": "wide",
+   "s": [
+    0
+   ],
+   "set": "supermarket",
+   "time": "day",
+   "chars": [
+    {
+     "id": "lenora",
+     "x": 960,
+     "emotion": "neutral",
+     "pose": "idle",
+     "beats": [
+      {
+       "at": "choice",
+       "pose": "present",
+       "emotion": "excited"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "drift": 6
+   },
+   "visual_intent": "Wide supermarket view: lenora slides the salt — the way salt stays close; no cafe, no school; lenora is in frame (neutral), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    1
+   ],
+   "set": "supermarket",
+   "time": "day",
+   "who": "lenora",
+   "side": "right",
+   "emotion": "happy",
+   "pose": "point",
+   "beats": [
+    {
+     "at": "lenora",
+     "pose": "celebrate",
+     "emotion": "neutral"
+    }
+   ],
+   "visual_intent": "Closeup of the salt on the supermarket shelf edge — its smallness; no cafe, no school; lenora is in frame (happy), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    2
+   ],
+   "set": "supermarket",
+   "time": "day",
+   "chars": [
+    {
+     "id": "lenora",
+     "x": 960,
+     "emotion": "worried",
+     "pose": "hold",
+     "beats": [
+      {
+       "at": "smallness",
+       "pose": "think",
+       "emotion": "happy"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "drift": 6
+   },
+   "visual_intent": "Wide supermarket view: rice added — the salt keeps its edge; no school; lenora is in frame (worried), the camera stays on the same place."
+  },
+  {
+   "kind": "walk",
+   "s": [
+    3
+   ],
+   "set": "supermarket",
+   "time": "day",
+   "chars": [
+    {
+     "id": "lenora",
+     "x": 820,
+     "emotion": "calm",
+     "pose": "idle",
+     "walk": [
+      700,
+      1220
+     ]
+    }
+   ],
+   "visual_intent": "Wide supermarket view: the knife — the table turns stage; no cafe; lenora is in frame (calm), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    4
+   ],
+   "set": "supermarket",
+   "time": "day",
+   "who": "lenora",
+   "side": "left",
+   "emotion": "shocked",
+   "pose": "present",
+   "beats": [
+    {
+     "at": "asked",
+     "pose": "idle",
+     "emotion": "calm"
+    }
+   ],
+   "visual_intent": "Wide supermarket view: lenora asks — where did the pinch come from; no cafe; lenora is in frame (shocked), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    5
+   ],
+   "set": "supermarket",
+   "time": "day",
+   "chars": [
+    {
+     "id": "lenora",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "celebrate",
+     "beats": [
+      {
+       "at": "anywhere",
+       "pose": "point",
+       "emotion": "shocked"
+      }
+     ]
+    }
+   ],
+   "visual_intent": "Closeup of the supermarket room answer — it came from nowhere; no cafe, no school; lenora is in frame (thinking), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    6
+   ],
+   "set": "supermarket",
+   "time": "day",
+   "who": "lenora",
+   "side": "left",
+   "emotion": "confident",
+   "pose": "think",
+   "beats": [
+    {
+     "at": "thought",
+     "pose": "hold",
+     "emotion": "thinking"
+    }
+   ],
+   "visual_intent": "Wide supermarket view: the river — the sea — the scooped salt; no school; lenora is in frame (confident), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    7
+   ],
+   "set": "supermarket",
+   "time": "day",
+   "chars": [
+    {
+     "id": "lenora",
+     "x": 960,
+     "emotion": "excited",
+     "pose": "shrug",
+     "beats": [
+      {
+       "at": "considered",
+       "pose": "explain",
+       "emotion": "confident"
+      }
+     ]
+    }
+   ],
+   "visual_intent": "Wide supermarket view: the island — the market — the bowl; no school; lenora is in frame (excited), the camera stays on the same place."
+  },
+  {
+   "kind": "walk",
+   "s": [
+    8
+   ],
+   "set": "supermarket",
+   "time": "day",
+   "chars": [
+    {
+     "id": "lenora",
+     "x": 820,
+     "emotion": "neutral",
+     "pose": "idle",
+     "walk": [
+      700,
+      1220
+     ]
+    }
+   ],
+   "visual_intent": "Closeup of the salt pinch on the supermarket shelf — a signature — a promise; no cafe; lenora is in frame (neutral), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    9
+   ],
+   "set": "supermarket",
+   "time": "day",
+   "who": "lenora",
+   "side": "right",
+   "emotion": "happy",
+   "pose": "point",
+   "beats": [
+    {
+     "at": "stayed",
+     "pose": "celebrate",
+     "emotion": "neutral"
+    }
+   ],
+   "visual_intent": "Polaroid of the dish on the supermarket shelf — salt sharp — the plate holds the meal; no school; lenora is in frame (happy), the camera stays on the same place.",
+   "polaroid": {
+    "at": "meal",
+    "who": "lenora"
+   }
+  }
+ ]
+}

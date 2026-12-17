@@ -1,0 +1,383 @@
+{
+ "title": "The Honest House",
+ "mood": "mystery",
+ "cast": {
+  "lena": {
+   "skin": "fair",
+   "outfit": "dress",
+   "color": "#F2C14E",
+   "hair": "bun",
+   "hair_col": "#6B4A2A"
+  },
+  "elias": {
+   "skin": "brown",
+   "outfit": "hoodie",
+   "color": "#4A4A55",
+   "hair": "short",
+   "hair_col": "#1C1B22"
+  }
+ },
+ "shots": [
+  {
+   "kind": "walk",
+   "s": [
+    0
+   ],
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "lena",
+     "x": 960,
+     "emotion": "calm",
+     "pose": "idle",
+     "beats": [
+      {
+       "at": "sat",
+       "pose": "think",
+       "emotion": "thinking"
+      }
+     ],
+     "walk": [
+      700,
+      1220
+     ]
+    }
+   ],
+   "cam": {
+    "drift": 6
+   },
+   "visual_intent": "Living room interior at night: Lena walks in from the left door carrying a market bag and sits on the sofa by the bookshelf; warm curtains and a quiet lamp visible; no street, no second character, no classroom."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    1
+   ],
+   "set": "home",
+   "time": "night",
+   "who": "lena",
+   "side": "left",
+   "emotion": "thinking",
+   "pose": "think",
+   "beats": [
+    {
+     "at": "honest",
+     "pose": "idle",
+     "emotion": "worried"
+    }
+   ],
+   "visual_intent": "Close-up on Lena listening in the living room with the warm window and curtains soft behind her, the house feels alive; no street, no other character, no cafe."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    2
+   ],
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "lena",
+     "x": 820,
+     "emotion": "embarrassed",
+     "pose": "shrug",
+     "beats": [
+      {
+       "at": "lied",
+       "pose": "hips",
+       "emotion": "smug"
+      }
+     ]
+    }
+   ],
+   "visual_intent": "Living room wide: Lena on the sofa with a dish cloth in her hand, smiling too brightly as she says she did the washing up; no street, no other character, no cafe counter."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    3
+   ],
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "lena",
+     "x": 780,
+     "emotion": "worried",
+     "pose": "stressed",
+     "beats": [
+      {
+       "at": "twitched",
+       "pose": "stressed",
+       "emotion": "shocked"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "icon": "clock",
+     "x": 1180,
+     "y": 360,
+     "s": 0.75,
+     "motion": "shake",
+     "at": "chime"
+    }
+   ],
+   "required_props": [
+    "clock"
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": "chime"
+    }
+   ],
+   "cam": {
+    "kicks": [
+     {
+      "at": "chime",
+      "amp": 10,
+      "dur": 0.4
+     }
+    ]
+   },
+   "visual_intent": "Living room wide under the wall clock: the curtains twitch, the sofa sighs, and the clock gives a loud double chime while Lena flinches on the sofa; no school interior, no cafe, no second character."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    4
+   ],
+   "set": "home",
+   "time": "night",
+   "who": "lena",
+   "side": "right",
+   "emotion": "embarrassed",
+   "pose": "idle",
+   "beats": [
+    {
+     "at": "sorry",
+     "pose": "idle",
+     "emotion": "sad"
+    },
+    {
+     "at": "listening",
+     "pose": "think",
+     "emotion": "calm"
+    }
+   ],
+   "visual_intent": "Close-up on Lena saying sorry in the quiet living room, the curtains and sofa behind her perfectly still; no street, no other character, no cafe."
+  },
+  {
+   "kind": "dialogue",
+   "s": [
+    5
+   ],
+   "set": "home",
+   "time": "day",
+   "chars": [
+    {
+     "id": "lena",
+     "x": 790,
+     "emotion": "calm",
+     "pose": "idle"
+    },
+    {
+     "id": "elias",
+     "x": 1130,
+     "emotion": "smug",
+     "pose": "pockets",
+     "enter": "right",
+     "beats": [
+      {
+       "at": "walked",
+       "pose": "arms_crossed",
+       "emotion": "smug"
+      }
+     ]
+    }
+   ],
+   "visual_intent": "Living room in daylight: Elias, the town liar in a grey hoodie, walks in through the right door while Lena stands by the sofa; no street, no classroom, no night lighting."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    6
+   ],
+   "set": "home",
+   "time": "day",
+   "who": "elias",
+   "side": "right",
+   "emotion": "smug",
+   "pose": "arms_crossed",
+   "beats": [
+    {
+     "at": "sentence",
+     "pose": "pockets",
+     "emotion": "nervous"
+    }
+   ],
+   "visual_intent": "Close-up on Elias with his arms crossed, the curtains and sofa bristling softly in the background of the living room; no street, no other character, no cafe."
+  },
+  {
+   "kind": "dialogue",
+   "s": [
+    7
+   ],
+   "set": "home",
+   "time": "day",
+   "chars": [
+    {
+     "id": "lena",
+     "x": 790,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": true,
+     "beats": [
+      {
+       "at": "truth",
+       "pose": "explain",
+       "emotion": "confident"
+      }
+     ]
+    },
+    {
+     "id": "elias",
+     "x": 1130,
+     "emotion": "nervous",
+     "pose": "pockets"
+    }
+   ],
+   "visual_intent": "Living room wide in daylight: Lena gestures kindly at the room while Elias listens uneasily; the house only shows the truth, it never punishes; no street, no classroom, no cafe."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    8
+   ],
+   "set": "home",
+   "time": "day",
+   "who": "elias",
+   "side": "left",
+   "emotion": "nervous",
+   "pose": "pockets",
+   "beats": [
+    {
+     "at": "quiet",
+     "pose": "idle",
+     "emotion": "tired"
+    },
+    {
+     "at": "hide",
+     "pose": "shrug",
+     "emotion": "worried"
+    }
+   ],
+   "visual_intent": "Close-up on Elias standing quietly in the living room, looking at the corner of the room he is trying to hide in; no street, no other character, no cafe."
+  },
+  {
+   "kind": "dialogue",
+   "s": [
+    9
+   ],
+   "set": "home",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elias",
+     "x": 1130,
+     "emotion": "calm",
+     "pose": "explain",
+     "talk": true,
+     "beats": [
+      {
+       "at": "honestly",
+       "pose": "celebrate",
+       "emotion": "happy"
+      }
+     ]
+    },
+    {
+     "id": "lena",
+     "x": 790,
+     "emotion": "happy",
+     "pose": "idle"
+    }
+   ],
+   "visual_intent": "Living room: Elias speaks honestly for the first time, hands open, while Lena listens with a warm smile; no street, no classroom, no cafe."
+  },
+  {
+   "kind": "dialogue",
+   "s": [
+    10
+   ],
+   "set": "home",
+   "time": "day",
+   "chars": [
+    {
+     "id": "lena",
+     "x": 790,
+     "emotion": "happy",
+     "pose": "idle"
+    },
+    {
+     "id": "elias",
+     "x": 1130,
+     "emotion": "happy",
+     "pose": "celebrate",
+     "beats": [
+      {
+       "at": "breathed",
+       "pose": "idle",
+       "emotion": "calm"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "name": "shimmer",
+     "at": "bloomed"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ]
+   },
+   "visual_intent": "Living room in daylight: a warm light glows along the edges and the sofa gently breathes while Lena and Elias smile; no street, no classroom, no cafe."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    11
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "lena",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "present",
+     "beats": [
+      {
+       "at": "taught",
+       "pose": "point",
+       "emotion": "confident"
+      }
+     ]
+    }
+   ],
+   "polaroid": {
+    "at": "listener",
+    "who": "lena"
+   },
+   "visual_intent": "Street outside the house in daylight: Lena stands at her front door and gestures to the whole street, calm and proud; no classroom, no cafe, no indoor sofa.",
+   "location_ok": true
+  }
+ ]
+}

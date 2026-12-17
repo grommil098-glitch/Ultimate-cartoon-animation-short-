@@ -1,0 +1,22 @@
+{
+  "name": "ultimate-cartoon-shorts",
+  "displayName": "Ultimate Cartoon Shorts",
+  "version": "14.0.0",
+  "description": "Unified 2D cartoon short production system. 21 categories, 12 storytelling modes, Skia-based renderer. Idea-to-video pipeline: category selection, idea generation, research, narration, storyboard, asset audit, animation, rendering. Works with Claude.ai on Android (Google Colab for rendering).",
+  "author": {
+    "name": "ReachMora",
+    "url": "https://github.com/grommil098-glitch/Ultimate-cartoon-animation-short-"
+  },
+  "homepage": "https://github.com/grommil098-glitch/Ultimate-cartoon-animation-short-",
+  "repository": "https://github.com/grommil098-glitch/Ultimate-cartoon-animation-short-",
+  "keywords": [
+    "cartoon",
+    "animation",
+    "video",
+    "storyboard",
+    "production",
+    "youtube",
+    "2d",
+    "skia"
+  ]
+}

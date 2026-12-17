@@ -1,0 +1,243 @@
+{
+ "title": "The Empty Egg",
+ "mood": "mystery",
+ "cast": {
+  "dana": {
+   "skin": "tan",
+   "outfit": "tshirt",
+   "color": "#5E4A3A",
+   "hair": "short",
+   "hair_col": "#1C1B22"
+  }
+ },
+ "shots": [
+  {
+   "kind": "wide",
+   "s": [
+    0
+   ],
+   "set": "table",
+   "time": "day",
+   "chars": [
+    {
+     "id": "dana",
+     "x": 960,
+     "emotion": "neutral",
+     "pose": "idle",
+     "beats": [
+      {
+       "at": "fossil",
+       "pose": "present",
+       "emotion": "excited"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "drift": 6
+   },
+   "visual_intent": "Wide table view: dana at the fossil discovery table — the egg out of reach; no cafe, no school; dana is in frame (neutral), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    1
+   ],
+   "set": "table",
+   "time": "day",
+   "who": "dana",
+   "side": "right",
+   "emotion": "happy",
+   "pose": "point",
+   "beats": [
+    {
+     "at": "weather",
+     "pose": "celebrate",
+     "emotion": "neutral"
+    }
+   ],
+   "visual_intent": "Closeup of the egg-like fossil — cracks like weather; no school; dana is in frame (happy), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    2
+   ],
+   "set": "table",
+   "time": "day",
+   "chars": [
+    {
+     "id": "dana",
+     "x": 960,
+     "emotion": "worried",
+     "pose": "hold",
+     "beats": [
+      {
+       "at": "traced",
+       "pose": "think",
+       "emotion": "happy"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "drift": 6
+   },
+   "visual_intent": "Closeup of the cracks under the glove — not empty; no school; dana is in frame (worried), the camera stays on the same place."
+  },
+  {
+   "kind": "walk",
+   "s": [
+    3
+   ],
+   "set": "table",
+   "time": "day",
+   "chars": [
+    {
+     "id": "dana",
+     "x": 820,
+     "emotion": "calm",
+     "pose": "idle",
+     "walk": [
+      700,
+      1220
+     ]
+    }
+   ],
+   "visual_intent": "Closeup of the egg shape on the table — nothing there at all; no school; dana is in frame (calm), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    4
+   ],
+   "set": "table",
+   "time": "day",
+   "who": "dana",
+   "side": "left",
+   "emotion": "shocked",
+   "pose": "present",
+   "beats": [
+    {
+     "at": "paperwork",
+     "pose": "idle",
+     "emotion": "calm"
+    }
+   ],
+   "visual_intent": "Wide table view: the deposit slips — no entry for the egg; no cafe; dana is in frame (shocked), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    5
+   ],
+   "set": "table",
+   "time": "day",
+   "chars": [
+    {
+     "id": "dana",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "celebrate",
+     "beats": [
+      {
+       "at": "brought",
+       "pose": "point",
+       "emotion": "shocked"
+      }
+     ]
+    }
+   ],
+   "visual_intent": "Wide table view: dana brings the skull to the table — the egg still on the shelf; no school; dana is in frame (thinking), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    6
+   ],
+   "set": "table",
+   "time": "day",
+   "who": "dana",
+   "side": "left",
+   "emotion": "confident",
+   "pose": "think",
+   "beats": [
+    {
+     "at": "experts",
+     "pose": "hold",
+     "emotion": "thinking"
+    }
+   ],
+   "visual_intent": "Wide table view: the experts careful with the crack — tongs, not hand; no school; dana is in frame (confident), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    7
+   ],
+   "set": "table",
+   "time": "day",
+   "chars": [
+    {
+     "id": "dana",
+     "x": 960,
+     "emotion": "excited",
+     "pose": "shrug",
+     "beats": [
+      {
+       "at": "answer",
+       "pose": "explain",
+       "emotion": "confident"
+      }
+     ]
+    }
+   ],
+   "visual_intent": "Closeup of the waiting egg on the table — the waiting is the answer-less part; no cafe, no school; dana is in frame (excited), the camera stays on the same place."
+  },
+  {
+   "kind": "walk",
+   "s": [
+    8
+   ],
+   "set": "table",
+   "time": "day",
+   "chars": [
+    {
+     "id": "dana",
+     "x": 820,
+     "emotion": "neutral",
+     "pose": "idle",
+     "walk": [
+      700,
+      1220
+     ]
+    }
+   ],
+   "visual_intent": "Wide table view: dana's hand on the table; no school; dana is in frame (neutral), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    9
+   ],
+   "set": "table",
+   "time": "day",
+   "who": "dana",
+   "side": "right",
+   "emotion": "happy",
+   "pose": "point",
+   "beats": [
+    {
+     "at": "excavation",
+     "pose": "celebrate",
+     "emotion": "neutral"
+    }
+   ],
+   "visual_intent": "Polaroid of the unclaimed egg on the table — the excavation never touched it; no cafe; dana is in frame (happy), the camera stays on the same place.",
+   "polaroid": {
+    "at": "touched",
+    "who": "dana"
+   }
+  }
+ ]
+}

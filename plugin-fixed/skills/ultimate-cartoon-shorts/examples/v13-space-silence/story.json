@@ -1,0 +1,233 @@
+{
+ "title": "The Silence in the Station",
+ "mood": "mystery",
+ "cast": {
+  "mira": {
+   "skin": "fair",
+   "outfit": "tshirt",
+   "color": "#4A6F8F",
+   "hair": "short",
+   "hair_col": "#1C1B22"
+  }
+ },
+ "shots": [
+  {
+   "kind": "wide",
+   "s": [
+    0
+   ],
+   "set": "space_station",
+   "chars": [
+    {
+     "id": "mira",
+     "x": 960,
+     "emotion": "neutral",
+     "pose": "idle",
+     "beats": [
+      {
+       "at": "orbital",
+       "pose": "present",
+       "emotion": "excited"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "drift": 6
+   },
+   "visual_intent": "Orbital station interior: control room with Mira checking instruments, dim; the observation window is softly visible; no cafe, no classroom; mira is in frame (neutral), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    1
+   ],
+   "set": "space_station",
+   "who": "mira",
+   "side": "right",
+   "emotion": "happy",
+   "pose": "point",
+   "beats": [
+    {
+     "at": "thought",
+     "pose": "celebrate",
+     "emotion": "neutral"
+    }
+   ],
+   "visual_intent": "Control panel close-up: Mira points at the reactor display, the flat warning light; no other furniture; no cafe; mira is in frame (happy), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    2
+   ],
+   "set": "space_station",
+   "chars": [
+    {
+     "id": "mira",
+     "x": 960,
+     "emotion": "worried",
+     "pose": "hold",
+     "beats": [
+      {
+       "at": "technician",
+       "pose": "think",
+       "emotion": "happy"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "drift": 6
+   },
+   "visual_intent": "Control room wide: Mira walks to the reactor console and confirms it is fine — no visible alarm; no classroom, no cafe; mira is in frame (worried), the camera stays on the same place."
+  },
+  {
+   "kind": "walk",
+   "s": [
+    3
+   ],
+   "set": "space_station",
+   "chars": [
+    {
+     "id": "mira",
+     "x": 820,
+     "emotion": "calm",
+     "pose": "idle",
+     "walk": [
+      700,
+      1220
+     ]
+    }
+   ],
+   "visual_intent": "External-science station: scanner showing a ghost signature between two satellites; the gap visible on the readout; no classroom; mira is in frame (calm), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    4
+   ],
+   "set": "space_station",
+   "who": "mira",
+   "side": "left",
+   "emotion": "shocked",
+   "pose": "present",
+   "beats": [
+    {
+     "at": "radioed",
+     "pose": "idle",
+     "emotion": "calm"
+    }
+   ],
+   "visual_intent": "Close-up on the radio console: the silence, no reply; the display shows the last sent message with no response; no cafe; mira is in frame (shocked), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    5
+   ],
+   "set": "space_station",
+   "chars": [
+    {
+     "id": "mira",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "celebrate",
+     "beats": [
+      {
+       "at": "observation",
+       "pose": "point",
+       "emotion": "shocked"
+      }
+     ]
+    }
+   ],
+   "visual_intent": "Wide walk: Mira leaves the control room, walking along the corridor toward the observation deck; no cafe, no classroom; mira is in frame (thinking), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    6
+   ],
+   "set": "space_station",
+   "who": "mira",
+   "side": "left",
+   "emotion": "confident",
+   "pose": "think",
+   "beats": [
+    {
+     "at": "instruments",
+     "pose": "hold",
+     "emotion": "thinking"
+    }
+   ],
+   "visual_intent": "Observation deck: instruments off, Mira entry; the frame is dominated by darkness; no cafe, no classroom; mira is in frame (confident), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    7
+   ],
+   "set": "space_station",
+   "chars": [
+    {
+     "id": "mira",
+     "x": 960,
+     "emotion": "excited",
+     "pose": "shrug",
+     "beats": [
+      {
+       "at": "nothing",
+       "pose": "explain",
+       "emotion": "confident"
+      }
+     ]
+    }
+   ],
+   "visual_intent": "Close-up on the huge window: absolutely nothing — not stars at any angle; the frame is empty; no other furniture; mira is in frame (excited), the camera stays on the same place."
+  },
+  {
+   "kind": "walk",
+   "s": [
+    8
+   ],
+   "set": "space_station",
+   "chars": [
+    {
+     "id": "mira",
+     "x": 820,
+     "emotion": "neutral",
+     "pose": "idle",
+     "walk": [
+      700,
+      1220
+     ]
+    }
+   ],
+   "visual_intent": "Mira's hand pressed on the glass, her eyes up; no stars, no vibration, just silence; no cafe; mira is in frame (neutral), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    9
+   ],
+   "set": "space_station",
+   "who": "mira",
+   "side": "right",
+   "emotion": "happy",
+   "pose": "point",
+   "beats": [
+    {
+     "at": "listening",
+     "pose": "celebrate",
+     "emotion": "neutral"
+    }
+   ],
+   "visual_intent": "Polaroid of the station, the empty observation deck; the cause is never found; no school, no cafe; mira is in frame (happy), the camera stays on the same place.",
+   "polaroid": {
+    "at": "listening",
+    "who": "mira"
+   }
+  }
+ ]
+}

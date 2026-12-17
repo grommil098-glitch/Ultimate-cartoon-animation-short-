@@ -1,0 +1,243 @@
+{
+ "title": "The Board That Remembers",
+ "mood": "mystery",
+ "cast": {
+  "jovie": {
+   "skin": "fair",
+   "outfit": "tshirt",
+   "color": "#3A6F8F",
+   "hair": "curly",
+   "hair_col": "#2A1E16"
+  }
+ },
+ "shots": [
+  {
+   "kind": "wide",
+   "s": [
+    0
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jovie",
+     "x": 960,
+     "emotion": "neutral",
+     "pose": "idle",
+     "beats": [
+      {
+       "at": "timeline",
+       "pose": "present",
+       "emotion": "excited"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "drift": 6
+   },
+   "visual_intent": "Wide board view: jovie traces the timeline — one line, the journey; no cafe, no school; jovie is in frame (neutral), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    1
+   ],
+   "set": "board",
+   "time": "day",
+   "who": "jovie",
+   "side": "right",
+   "emotion": "happy",
+   "pose": "point",
+   "beats": [
+    {
+     "at": "journey",
+     "pose": "celebrate",
+     "emotion": "neutral"
+    }
+   ],
+   "visual_intent": "Closeup of the board line — the whole route, jovie's hand; no school; jovie is in frame (happy), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    2
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jovie",
+     "x": 960,
+     "emotion": "worried",
+     "pose": "hold",
+     "beats": [
+      {
+       "at": "straight",
+       "pose": "think",
+       "emotion": "happy"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "drift": 6
+   },
+   "visual_intent": "Wide board view: the first line drawn, straight — the journey's mark; no cafe, no school; jovie is in frame (worried), the camera stays on the same place."
+  },
+  {
+   "kind": "walk",
+   "s": [
+    3
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jovie",
+     "x": 820,
+     "emotion": "calm",
+     "pose": "idle",
+     "walk": [
+      700,
+      1220
+     ]
+    }
+   ],
+   "visual_intent": "Closeup of the bent board line — the second mark; no school; jovie is in frame (calm), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    4
+   ],
+   "set": "board",
+   "time": "day",
+   "who": "jovie",
+   "side": "left",
+   "emotion": "shocked",
+   "pose": "present",
+   "beats": [
+    {
+     "at": "straightened",
+     "pose": "idle",
+     "emotion": "calm"
+    }
+   ],
+   "visual_intent": "Wide board view: the third line — straight again; no cafe; jovie is in frame (shocked), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    5
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jovie",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "celebrate",
+     "beats": [
+      {
+       "at": "journey",
+       "pose": "point",
+       "emotion": "shocked"
+      }
+     ]
+    }
+   ],
+   "visual_intent": "Wide board view: the line changed — the journey changed; no cafe; jovie is in frame (thinking), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    6
+   ],
+   "set": "board",
+   "time": "day",
+   "who": "jovie",
+   "side": "left",
+   "emotion": "confident",
+   "pose": "think",
+   "beats": [
+    {
+     "at": "history",
+     "pose": "hold",
+     "emotion": "thinking"
+    }
+   ],
+   "visual_intent": "Closeup of the board — the line held a history; no cafe; jovie is in frame (confident), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    7
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jovie",
+     "x": 960,
+     "emotion": "excited",
+     "pose": "shrug",
+     "beats": [
+      {
+       "at": "journey",
+       "pose": "explain",
+       "emotion": "confident"
+      }
+     ]
+    }
+   ],
+   "visual_intent": "Wide board view: the board held — the journey changed; no school; jovie is in frame (excited), the camera stays on the same place."
+  },
+  {
+   "kind": "walk",
+   "s": [
+    8
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jovie",
+     "x": 820,
+     "emotion": "neutral",
+     "pose": "idle",
+     "walk": [
+      700,
+      1220
+     ]
+    }
+   ],
+   "visual_intent": "Closeup of the fourth — the line bent again; no school; jovie is in frame (neutral), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    9
+   ],
+   "set": "board",
+   "time": "day",
+   "who": "jovie",
+   "side": "right",
+   "emotion": "happy",
+   "pose": "point",
+   "beats": [
+    {
+     "at": "story",
+     "pose": "celebrate",
+     "emotion": "neutral"
+    }
+   ],
+   "visual_intent": "Polaroid of the board — the line held, the journey the story; no cafe; jovie is in frame (happy), the camera stays on the same place.",
+   "polaroid": {
+    "at": "board",
+    "who": "jovie"
+   }
+  }
+ ]
+}

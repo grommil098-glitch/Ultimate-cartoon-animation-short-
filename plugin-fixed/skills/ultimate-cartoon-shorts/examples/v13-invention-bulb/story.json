@@ -1,0 +1,234 @@
+{
+ "title": "The Bulb That Changed Everything",
+ "mood": "upbeat",
+ "cast": {
+  "nora": {
+   "skin": "tan",
+   "outfit": "tshirt",
+   "color": "#C8242C",
+   "hair": "curly",
+   "hair_col": "#2A1E16"
+  }
+ },
+ "shots": [
+  {
+   "kind": "wide",
+   "s": [
+    0
+   ],
+   "set": "street",
+   "time": "night",
+   "chars": [
+    {
+     "id": "nora",
+     "x": 960,
+     "emotion": "neutral",
+     "pose": "idle",
+     "beats": [
+      {
+       "at": "candlelight",
+       "pose": "present",
+       "emotion": "excited"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "drift": 6
+   },
+   "visual_intent": "Dusk street: dark windows, a few candles in small windows; the streets are unlit; no cafe, no office interior; nora is in frame (neutral), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    1
+   ],
+   "set": "street",
+   "who": "nora",
+   "side": "right",
+   "emotion": "happy",
+   "pose": "point",
+   "beats": [
+    {
+     "at": "filament",
+     "pose": "celebrate",
+     "emotion": "neutral"
+    }
+   ],
+   "visual_intent": "Street at dusk: nora holds up a single bulb, its steady warm light; no cafe, no school; nora is in frame (happy), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    2
+   ],
+   "set": "street",
+   "chars": [
+    {
+     "id": "nora",
+     "x": 960,
+     "emotion": "worried",
+     "pose": "hold",
+     "beats": [
+      {
+       "at": "electricity",
+       "pose": "think",
+       "emotion": "happy"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "drift": 6
+   },
+   "visual_intent": "Close-up inside the bulb: the thin filament, faintly glowing; no cafe, no other furniture; nora is in frame (worried), the camera stays on the same place."
+  },
+  {
+   "kind": "walk",
+   "s": [
+    3
+   ],
+   "set": "street",
+   "chars": [
+    {
+     "id": "nora",
+     "x": 820,
+     "emotion": "calm",
+     "pose": "idle",
+     "walk": [
+      700,
+      1220
+     ]
+    }
+   ],
+   "visual_intent": "Close-up on the filament: electricity passes through; it heats up, glowing hot; no other furniture; nora is in frame (calm), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    4
+   ],
+   "set": "street",
+   "who": "nora",
+   "side": "left",
+   "emotion": "shocked",
+   "pose": "present",
+   "beats": [
+    {
+     "at": "light",
+     "pose": "idle",
+     "emotion": "calm"
+    }
+   ],
+   "visual_intent": "Evening street: the bulb switches on and the light spills into the windows; no school; nora is in frame (shocked), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    5
+   ],
+   "set": "street",
+   "chars": [
+    {
+     "id": "nora",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "celebrate",
+     "beats": [
+      {
+       "at": "streets",
+       "pose": "point",
+       "emotion": "shocked"
+      }
+     ]
+    }
+   ],
+   "visual_intent": "Evening street: nora walks after the sun has gone down; the street is lit; no office; nora is in frame (thinking), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    6
+   ],
+   "set": "street",
+   "who": "nora",
+   "side": "left",
+   "emotion": "confident",
+   "pose": "think",
+   "beats": [
+    {
+     "at": "rewrote",
+     "pose": "hold",
+     "emotion": "thinking"
+    }
+   ],
+   "visual_intent": "Wide street: shops and offices all lit at once, on demand; no cafe; nora is in frame (confident), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    7
+   ],
+   "set": "street",
+   "chars": [
+    {
+     "id": "nora",
+     "x": 960,
+     "emotion": "excited",
+     "pose": "shrug",
+     "beats": [
+      {
+       "at": "trusted",
+       "pose": "explain",
+       "emotion": "confident"
+      }
+     ]
+    }
+   ],
+   "visual_intent": "Wide evening street: the bulb rewrites the day — the whole street holds the light; no school; nora is in frame (excited), the camera stays on the same place."
+  },
+  {
+   "kind": "walk",
+   "s": [
+    8
+   ],
+   "set": "street",
+   "chars": [
+    {
+     "id": "nora",
+     "x": 820,
+     "emotion": "neutral",
+     "pose": "idle",
+     "walk": [
+      700,
+      1220
+     ]
+    }
+   ],
+   "visual_intent": "Close-up on the candle: the old flickering light, fading; no new light in the frame, no cafe; nora is in frame (neutral), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    9
+   ],
+   "set": "street",
+   "who": "nora",
+   "side": "right",
+   "emotion": "happy",
+   "pose": "point",
+   "beats": [
+    {
+     "at": "remembers",
+     "pose": "celebrate",
+     "emotion": "neutral"
+    }
+   ],
+   "visual_intent": "Polaroid of an evening street, lit at last; the old dark is remembered but gone; no school, no cafe; nora is in frame (happy), the camera stays on the same place.",
+   "polaroid": {
+    "at": "light",
+    "who": "nora"
+   }
+  }
+ ]
+}

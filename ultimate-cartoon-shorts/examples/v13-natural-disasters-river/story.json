@@ -1,0 +1,243 @@
+{
+ "title": "The River That Asks",
+ "mood": "dramatic",
+ "cast": {
+  "oluwa": {
+   "skin": "tan",
+   "outfit": "tshirt",
+   "color": "#C8242C",
+   "hair": "short",
+   "hair_col": "#1C1B22"
+  }
+ },
+ "shots": [
+  {
+   "kind": "wide",
+   "s": [
+    0
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "oluwa",
+     "x": 960,
+     "emotion": "neutral",
+     "pose": "idle",
+     "beats": [
+      {
+       "at": "measures",
+       "pose": "present",
+       "emotion": "excited"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "drift": 6
+   },
+   "visual_intent": "Wide street view: oluwa watches the river — the question and the answer; no cafe, no school; oluwa is in frame (neutral), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    1
+   ],
+   "set": "street",
+   "time": "day",
+   "who": "oluwa",
+   "side": "right",
+   "emotion": "happy",
+   "pose": "point",
+   "beats": [
+    {
+     "at": "watched",
+     "pose": "celebrate",
+     "emotion": "neutral"
+    }
+   ],
+   "visual_intent": "Wide street view: oluwa at the river — the question grows; no cafe; oluwa is in frame (happy), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    2
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "oluwa",
+     "x": 960,
+     "emotion": "worried",
+     "pose": "hold",
+     "beats": [
+      {
+       "at": "question",
+       "pose": "think",
+       "emotion": "happy"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "drift": 6
+   },
+   "visual_intent": "Closeup of the risen bank on the street — the question; no cafe; oluwa is in frame (worried), the camera stays on the same place."
+  },
+  {
+   "kind": "walk",
+   "s": [
+    3
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "oluwa",
+     "x": 820,
+     "emotion": "calm",
+     "pose": "idle",
+     "walk": [
+      700,
+      1220
+     ]
+    }
+   ],
+   "visual_intent": "Wide street view: the river's small noise — the rumble; no cafe; oluwa is in frame (calm), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    4
+   ],
+   "set": "street",
+   "time": "day",
+   "who": "oluwa",
+   "side": "left",
+   "emotion": "shocked",
+   "pose": "present",
+   "beats": [
+    {
+     "at": "question",
+     "pose": "idle",
+     "emotion": "calm"
+    }
+   ],
+   "visual_intent": "Closeup of the deadline on the street — the waiting river; no cafe; oluwa is in frame (shocked), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    5
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "oluwa",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "celebrate",
+     "beats": [
+      {
+       "at": "needed",
+       "pose": "point",
+       "emotion": "shocked"
+      }
+     ]
+    }
+   ],
+   "visual_intent": "Wide street view: the rise of the river — the answer; no cafe, no school; oluwa is in frame (thinking), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    6
+   ],
+   "set": "street",
+   "time": "day",
+   "who": "oluwa",
+   "side": "left",
+   "emotion": "confident",
+   "pose": "think",
+   "beats": [
+    {
+     "at": "spread",
+     "pose": "hold",
+     "emotion": "thinking"
+    }
+   ],
+   "visual_intent": "Wide street view: the spread — the street becomes the river; no school; oluwa is in frame (confident), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    7
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "oluwa",
+     "x": 960,
+     "emotion": "excited",
+     "pose": "shrug",
+     "beats": [
+      {
+       "at": "question",
+       "pose": "explain",
+       "emotion": "confident"
+      }
+     ]
+    }
+   ],
+   "visual_intent": "Wide street view: the question answered — the street stayed; no school; oluwa is in frame (excited), the camera stays on the same place."
+  },
+  {
+   "kind": "walk",
+   "s": [
+    8
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "oluwa",
+     "x": 820,
+     "emotion": "neutral",
+     "pose": "idle",
+     "walk": [
+      700,
+      1220
+     ]
+    }
+   ],
+   "visual_intent": "Closeup of the river asking — the street held; no school; oluwa is in frame (neutral), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    9
+   ],
+   "set": "street",
+   "time": "day",
+   "who": "oluwa",
+   "side": "right",
+   "emotion": "happy",
+   "pose": "point",
+   "beats": [
+    {
+     "at": "street",
+     "pose": "celebrate",
+     "emotion": "neutral"
+    }
+   ],
+   "visual_intent": "Polaroid of the river quiet — the street held the change; no cafe; oluwa is in frame (happy), the camera stays on the same place.",
+   "polaroid": {
+    "at": "change",
+    "who": "oluwa"
+   }
+  }
+ ]
+}

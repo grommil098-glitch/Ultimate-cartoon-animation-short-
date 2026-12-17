@@ -1,0 +1,243 @@
+{
+ "title": "The Creek Marker",
+ "mood": "mystery",
+ "cast": {
+  "rex": {
+   "skin": "tan",
+   "outfit": "tshirt",
+   "color": "#2E5E8A",
+   "hair": "short",
+   "hair_col": "#2A1E16"
+  }
+ },
+ "shots": [
+  {
+   "kind": "wide",
+   "s": [
+    0
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "rex",
+     "x": 960,
+     "emotion": "neutral",
+     "pose": "idle",
+     "beats": [
+      {
+       "at": "hillside",
+       "pose": "present",
+       "emotion": "excited"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "drift": 6
+   },
+   "visual_intent": "Wide street view: rex at the footpath bend — the legend marker at the creek; no cafe, no school; rex is in frame (neutral), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    1
+   ],
+   "set": "street",
+   "time": "day",
+   "who": "rex",
+   "side": "right",
+   "emotion": "happy",
+   "pose": "point",
+   "beats": [
+    {
+     "at": "watched",
+     "pose": "celebrate",
+     "emotion": "neutral"
+    }
+   ],
+   "visual_intent": "Closeup of the legend marker by the stone cairn; no school; rex is in frame (happy), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    2
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "rex",
+     "x": 960,
+     "emotion": "worried",
+     "pose": "hold",
+     "beats": [
+      {
+       "at": "shifted",
+       "pose": "think",
+       "emotion": "happy"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "drift": 6
+   },
+   "visual_intent": "Wide street view: the creek shift marked on the map; no school; rex is in frame (worried), the camera stays on the same place."
+  },
+  {
+   "kind": "walk",
+   "s": [
+    3
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "rex",
+     "x": 820,
+     "emotion": "calm",
+     "pose": "idle",
+     "walk": [
+      700,
+      1220
+     ]
+    }
+   ],
+   "visual_intent": "Closeup of the street marker unexplained against the footpath — no photograph of it exists; no cafe, no school; rex is in frame (calm), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    4
+   ],
+   "set": "street",
+   "time": "day",
+   "who": "rex",
+   "side": "left",
+   "emotion": "shocked",
+   "pose": "present",
+   "beats": [
+    {
+     "at": "marker",
+     "pose": "idle",
+     "emotion": "calm"
+    }
+   ],
+   "visual_intent": "Wide street view: the cairn sitting where the marker should be; no cafe; rex is in frame (shocked), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    5
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "rex",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "celebrate",
+     "beats": [
+      {
+       "at": "watched",
+       "pose": "point",
+       "emotion": "shocked"
+      }
+     ]
+    }
+   ],
+   "visual_intent": "Wide street view: rex watching the creek drift on; no school; rex is in frame (thinking), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    6
+   ],
+   "set": "street",
+   "time": "day",
+   "who": "rex",
+   "side": "left",
+   "emotion": "confident",
+   "pose": "think",
+   "beats": [
+    {
+     "at": "evidence",
+     "pose": "hold",
+     "emotion": "thinking"
+    }
+   ],
+   "visual_intent": "Closeup of the creek's only evidence — the water itself; no cafe; rex is in frame (confident), the camera stays on the same place."
+  },
+  {
+   "kind": "wide",
+   "s": [
+    7
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "rex",
+     "x": 960,
+     "emotion": "excited",
+     "pose": "shrug",
+     "beats": [
+      {
+       "at": "legend",
+       "pose": "explain",
+       "emotion": "confident"
+      }
+     ]
+    }
+   ],
+   "visual_intent": "Wide street view: the shape of the legend — told well; no school; rex is in frame (excited), the camera stays on the same place."
+  },
+  {
+   "kind": "walk",
+   "s": [
+    8
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "rex",
+     "x": 820,
+     "emotion": "neutral",
+     "pose": "idle",
+     "walk": [
+      700,
+      1220
+     ]
+    }
+   ],
+   "visual_intent": "Wide street view: the creek flowing on the hillside map; no school; rex is in frame (neutral), the camera stays on the same place."
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    9
+   ],
+   "set": "street",
+   "time": "day",
+   "who": "rex",
+   "side": "right",
+   "emotion": "happy",
+   "pose": "point",
+   "beats": [
+    {
+     "at": "unargued",
+     "pose": "celebrate",
+     "emotion": "neutral"
+    }
+   ],
+   "visual_intent": "Polaroid of the marker at dusk — the creek unnamed, the stone unargued; no school; rex is in frame (happy), the camera stays on the same place.",
+   "polaroid": {
+    "at": "unargued",
+    "who": "rex"
+   }
+  }
+ ]
+}
